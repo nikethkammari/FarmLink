@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Retailer Dashboard | AgroTrade</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .feedback-box textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .feedback-box select {
+      padding: 6px;
+      margin-top: 8px;
+    }
+
+    .feedback-box button {
+      margin-top: 10px;
+      background: #1565c0;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <h2>🛒 Retailer Portal</h2>
+  <p>Browse products • Place orders • Make payments</p>
+</header>
+
+<div class="product-grid">
+
+  <!-- Product Card -->
+  <div class="product-card">
+    <img src="https://via.placeholder.com/150">
+    <h4>Tomatoes</h4>
+    <p>₹40 / KG</p>
+    <p>Status: <b>Available</b></p>
+    <button onclick="alert('Order placed successfully')">Place Order</button>
+    <button onclick="alert('Payment successful')">Pay Now</button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://via.placeholder.com/150">
+    <h4>Wheat</h4>
+    <p>₹30 / KG</p>
+    <p>Status: <b>Limited Stock</b></p>
+    <button onclick="alert('Order placed successfully')">Place Order</button>
+    <button onclick="alert('Payment successful')">Pay Now</button>
+  </div>
+
+</div>
+
+<!-- Feedback Section -->
+<div class="section">
+  <h3>⭐ Feedback & Rating</h3>
+
+  <div class="feedback-box">
+    <label>Rate your experience:</label><br>
+    <select>
+      <option>⭐</option>
+      <option>⭐⭐</option>
+      <option>⭐⭐⭐</option>
+      <option>⭐⭐⭐⭐</option>
+      <option>⭐⭐⭐⭐⭐</option>
+    </select>
+
+    <br><br>
+    <textarea rows="4" placeholder="Write your feedback here..."></textarea>
+    <br>
+    <button>Submit Feedback</button>
+  </div>
+</div>
+
+</body>
+</html>
