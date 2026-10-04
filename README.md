@@ -1,4 +1,4 @@
-# 🚜 Features
+# Features
 
 ## 👨‍🌾 Farmer Module
 - Farmer Registration & Login
